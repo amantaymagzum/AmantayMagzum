@@ -1,41 +1,41 @@
 <p align="center">
-  <img src="./assets/banner.svg" alt="Makko — game developer. Unity, C#, 2D and 3D." width="100%" />
+  <img src="./assets/banner.svg" alt="Makko. Разработка программ и игр." width="100%" />
 </p>
 
-<p align="center">
-  <b>Gameplay code. Pixel art. One more playtest.</b>
-</p>
+# Магзум Амантай
 
----
+Разрабатываю сервисы для школьного IT и инструменты для занятий. Работаю с Active Directory и Microsoft 365, автоматизирую задачи, которые раньше приходилось выполнять вручную. Преподаю основы разработки игр в 7 классе.
 
-### Hey, I'm Magzum — Makko online.
+## Проекты
 
-I make 2D and 3D games with **Unity and C#**. I use **Blender** and **Aseprite** for models, pixel art, and animation.
+### [NEAM](https://github.com/amantaymagzum/NEAM)
 
-This is where I'm bringing together my older games and new projects: code, playable builds, and a look at how they work.
+Система заявок в IT-отдел и техслужбу школы. Сотрудник описывает проблему и прикладывает фотографии, исполнитель берёт заявку в работу и фиксирует результат. Если проблема осталась, заявку можно открыть повторно или передать коллеге. Разработал систему и внедрил её в работу школы.
 
-### Featured project
+Исходники на GitHub относятся к версии 0.6.1. Сервер написан на Python и FastAPI; в проекте есть веб-интерфейс и мобильный клиент на Flutter.
 
-**[NIS-GameCenter](https://github.com/amantaymagzum/NIS-GameCenter)** — a browser-based 2D game editor for teaching game development to 7th-grade students. JavaScript scripting, a component-based scene editor, and 10 illustrated lessons with practical tasks.
+### [NIS-GameCenter](https://github.com/amantaymagzum/NIS-GameCenter)
 
-[Try it in your browser](https://amantaymagzum.github.io/NIS-GameCenter/) · [Explore the code](https://github.com/amantaymagzum/NIS-GameCenter)
+Браузерный редактор 2D-игр для моих занятий с семиклассниками. Ученики собирают сцену, пишут код на JavaScript и проверяют свою игру прямо в редакторе. В версии 1.0 можно рисовать спрайты, настраивать анимацию и сохранять готовую игру отдельным HTML-файлом. Курс состоит из 22 занятий по 45 минут.
 
-### My toolkit
+[Открыть редактор](https://amantaymagzum.github.io/NIS-GameCenter/)
 
-| Code & gameplay | Art & animation |
-| :--- | :--- |
-| Unity · C# | Blender · Aseprite |
+### AD Панель
 
-### What you'll find here
+Инструмент для повседневной работы с Active Directory. Объединяет операции с учётными записями и выгрузкой данных сотрудников и учеников. Сделал его, чтобы сократить ручную работу при администрировании.
 
-- **Game projects** — from small experiments to more complete games.
-- **Gameplay systems** — the code behind movement, interactions, and mechanics.
-- **Development notes** — what worked, what broke, and what changed after testing.
+### Telegram-бот посещаемости
 
-I'm adding projects over time. Each one will get its own description and instructions, so you can actually try it.
+Доработал существующего бота, который фиксирует вход и выход сотрудников и школьников через СКУД PERCo. Добавил сбор данных об опоздавших и отсутствующих.
 
----
+### [NIS-InformTest](https://github.com/amantaymagzum/NIS-InformTest)
 
-<p align="center">
-  <sub>Build something. Play it. Find the bug. Repeat.</sub>
-</p>
+Тест по информационной безопасности для 7 класса. В нём 60 вопросов по 12 темам с практическими ситуациями. Порядок вопросов и ответов меняется при каждом запуске, результат показывается ученику в конце. Данные на сервер не отправляются.
+
+[Открыть тест](https://amantaymagzum.github.io/NIS-InformTest/)
+
+## С чем работаю
+
+Для сервисов использую Python и FastAPI, для браузерных приложений JavaScript. С Active Directory работаю через PowerShell.
+
+Делаю игровые проекты на Unity и C#. Модели, пиксельную графику и анимацию создаю в Blender и Aseprite.
